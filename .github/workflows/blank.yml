@@ -23,7 +23,6 @@ jobs:
 
           Get-NetFirewallRule -DisplayName 'RDP via Tailscale' -ErrorAction SilentlyContinue |
             Remove-NetFirewallRule
-
           Get-NetFirewallRule -DisplayName 'RDP-Tailscale' -ErrorAction SilentlyContinue |
             Remove-NetFirewallRule
 
@@ -140,7 +139,6 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-
           $listening = $false
 
           for ($attempt = 0; $attempt -lt 12; $attempt++) {
